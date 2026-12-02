@@ -33,7 +33,7 @@ print(vtt_output)
 - **Limits**: `parse` enforces `max_chars` (default 10M) and `max_cues` (default 100k) to prevent memory exhaustion.
 - **Errors**: `SubtitleError` (codes: `input_too_large`, `too_many_cues`, `invalid_timestamp`, `missing_header`, `invalid_option`).
 
-## Why not <best-known alternative>
+## Why not an existing alternative?
 Unlike `pysrt` or `webvtt-py`, `subtitle-tools` enforces a single, unified data model (`Cue`) for both SRT and WebVTT. It performs exact format conversion by handling tags and HTML entities bidirectionally, and uses `fractions.Fraction` for frame-rate retiming to prevent cumulative drift.
 
 For more details, see [docs/SECURITY.md](docs/SECURITY.md).
